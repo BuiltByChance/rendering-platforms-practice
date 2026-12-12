@@ -1,0 +1,10 @@
+---
+layout: base
+title: 更新记录
+---
+<ol>
+  {% for item in site.posts %}
+  <li><a href="{{ item.url | relative_url }}">{{ item.title | escape }}</a>
+  <time>{{ item.date | date: "%Y-%m-%d" }}</time></li>
+  {% endfor %}
+</ol>

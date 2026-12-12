@@ -1,0 +1,6 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8">
+<title>{{ .Site.Title }}</title>
+<h1>{{ .Site.Title }}</h1>
+<ol>{{ range .Site.RegularPages.ByWeight }}
+  <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+{{ end }}</ol></html>

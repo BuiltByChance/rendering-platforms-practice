@@ -1,0 +1,4 @@
+baseURL = "https://example.org/manual/"
+title = "书店帮助"
+locale = "zh-cn"
+disableKinds = ["taxonomy","term","RSS","sitemap","section"]

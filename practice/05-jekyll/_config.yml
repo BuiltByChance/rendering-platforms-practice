@@ -1,0 +1,5 @@
+title: 书店帮助
+url: "https://example.org"
+baseurl: "/manual"
+permalink: /articles/:title/
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]

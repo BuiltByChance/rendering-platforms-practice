@@ -1,0 +1,15 @@
+{
+  "name": "study-07-03-gatsby",
+  "private": true,
+  "scripts": {
+    "build": "gatsby build",
+    "dev": "gatsby develop --host 127.0.0.1 --port 8373",
+    "serve": "gatsby serve --host 127.0.0.1 --port 8373"
+  },
+  "dependencies": {
+    "ajv": "8.20.0",
+    "gatsby": "5.16.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}

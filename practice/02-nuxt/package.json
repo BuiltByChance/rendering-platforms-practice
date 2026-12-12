@@ -1,0 +1,15 @@
+{
+  "name": "study-07-02-nuxt",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev --host 127.0.0.1 --port 8372",
+    "start": "node start.mjs"
+  },
+  "dependencies": {
+    "nuxt": "4.7.1",
+    "vue": "3.5.47",
+    "vue-router": "4.6.5"
+  }
+}
