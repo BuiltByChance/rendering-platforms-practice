@@ -63,6 +63,25 @@ export default 让这份模块提供一个默认导出。function Shelf 定义�
 
 [Next.js 页面与布局](https://nextjs.org/docs/app/getting-started/layouts-and-pages)　·　[Nuxt 页面目录](https://nuxt.com/docs/4.x/directory-structure/app/pages)
 
+## 换个情况，自己判断
+
+书店已有一份能显示书名的组件。把它放进框架规定的 pages 目录，才出现 /books 这个页面。谁决定了地址与文件怎么对应？
+
+- **A**　HTML 的标题标签
+- **B**　元框架的文件路由约定
+- **C**　浏览器按组件函数名猜测地址
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 B。** 组件描述一块界面，元框架可以扫描约定位置，把文件组织成对外路由并安排加载。
+
+**如果你选了 A**　标题能说明当前页面名称，不能凭自己增加外部可访问路径。
+
+**如果你选了 C**　浏览器只知道实际请求的 URL，不知道开发项目的目录规则。
+
+</details>
+
 ---
 
 **继续动手**　[Next.js 用三只时钟分辨静态生成、请求渲染与增量再生成](../practice/01-next/README.md)　·　[独立完成一道变式](../practice/01-next/README.md#try-f0801)

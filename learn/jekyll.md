@@ -81,6 +81,25 @@ Liquid 是这里用的模板语言。`{{ … }}` 表示将结果写到当前位�
 
 [布局与 content](https://jekyllrb.com/docs/layouts/)　·　[文章及文件名](https://jekyllrb.com/docs/posts/)　·　[配置选项](https://jekyllrb.com/docs/configuration/options/)
 
+## 换个情况，自己判断
+
+按 Jekyll 的普通文章约定，在 &#95;posts 新增文件，页面可见却没进文章列表。想让生成器按日期识别，应先核对什么？
+
+- **A**　文章文件名、日期和发布状态
+- **B**　全站样式表所在目录和文件名
+- **C**　Markdown 正文中展示的发布日期
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 A。** 普通文章文件名需符合日期和名称约定，如 2026-01-01-title.md。还要留意未来日期及未发布设置。
+
+**如果你选了 B**　样式表影响显示。先核对生成结果里有没有这篇文章。
+
+**如果你选了 C**　正文里的日期可以给读者看，生成器还要按文件名与元数据来识别。
+
+</details>
+
 ---
 
 **继续动手**　[Jekyll 从带日期的 Markdown 生成更新记录](../practice/05-jekyll/README.md)　·　[独立完成一道变式](../practice/05-jekyll/README.md#try-f0904)

@@ -67,6 +67,25 @@ steps:
 
 [Pages 发布来源](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)　·　[自定义工作流](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages)　·　[手动触发](https://docs.github.com/en/actions/how-tos/manage-workflow-runs/manually-run-a-workflow)
 
+## 换个情况，自己判断
+
+GitHub 上能打开仓库里的 index.html 源代码，访问仓库首页仍然看到 README。想确认 Pages 是否已发布，应该查哪里？
+
+- **A**　看 Pages 发布来源、部署结果及站点地址
+- **B**　只确认 commit 成功就能断定 Pages 地址已经可用
+- **C**　删除 README 后仓库地址自然变成站点
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 A。** 仓库网页负责展示代码和说明，静态站点有自己的发布过程和网址。两者可以并存。
+
+**如果你选了 B**　提交只证明版本已经被保存。发布来源、构建和上线还可能有各自的状态。
+
+**如果你选了 C**　删除说明不等于运行部署，仓库地址仍然用来浏览项目。
+
+</details>
+
 ---
 
 **继续动手**　[同一份静态产物如何交给三种平台](../practice/06-host/README.md)　·　[独立完成一道变式](../practice/06-host/README.md#try-f0908)

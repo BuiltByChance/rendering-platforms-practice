@@ -103,6 +103,25 @@ export const query = graphql`
 
 [Gatsby 的文件路由](https://www.gatsbyjs.com/docs/reference/routing/creating-routes/)　·　[GraphQL 数据层](https://www.gatsbyjs.com/docs/reference/graphql-data-layer/graphql-api/)
 
+## 换个情况，自己判断
+
+Gatsby 在构建时通过查询取得免运门槛并写入静态页面。数据源从 50 改成 60，站点没有运行时查询。哪一步才会让新值进入这份交付内容？
+
+- **A**　重新构建相关页面并发布新产物
+- **B**　只改浏览器标签页名称
+- **C**　让访问者在原页面等待足够久
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 A。** 构建查询只看到执行时的数据。要让访问者获得换过值的产物，还要交付相应版本。
+
+**如果你选了 B**　标签名称不影响构建查询取到的内容。
+
+**如果你选了 C**　没有运行时查询或重新生成步骤，等待不会把数据源中的 60 自动送进当前页面。
+
+</details>
+
 ---
 
 **继续动手**　[Gatsby 把页面组件和构建期查询变成静态文件](../practice/03-gatsby/README.md)　·　[独立完成一道变式](../practice/03-gatsby/README.md#try-f0902)

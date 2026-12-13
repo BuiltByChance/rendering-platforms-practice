@@ -146,6 +146,25 @@ python -m http.server 8378 --bind 127.0.0.1 --directory build/web
 
 [Dart 类与构造方法](https://dart.dev/language/classes)　·　[Dart 函数](https://dart.dev/language/functions)　·　[状态更新](https://api.flutter.dev/flutter/widgets/State/setState.html)　·　[组件测试](https://docs.flutter.dev/cookbook/testing/widget/introduction)　·　[Web 构建](https://docs.flutter.dev/platform-integration/web/building)
 
+## 换个情况，自己判断
+
+Flutter 数量上限为 3。把按钮写成 onPressed: count &lt; 3 ? add : null。现在 count 等于 3，界面重建后会怎样？
+
+- **A**　仍能点击，因为 null 是一个返回零的函数
+- **B**　界面一重建就自动把 count 减回 2
+- **C**　按钮禁用，无法通过这次按动调用 add
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 C。** 条件为假，三元表达式取最后一项 null。这里没有另设长按动作，按钮没有可执行的回调。
+
+**如果你选了 A**　null 表示没有提供这个回调，不是一个等待执行的函数。
+
+**如果你选了 B**　该表达式只决定回调是否存在，没有给数量赋新值。
+
+</details>
+
 ---
 
 **继续动手**　[Flutter Web 创建书单、测试交互并交付浏览器产物](../practice/08-flutter/README.md)　·　[独立完成一道变式](../practice/08-flutter/README.md#try-f0911)

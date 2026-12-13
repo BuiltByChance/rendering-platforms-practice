@@ -57,6 +57,25 @@ for (const step of [1, 1, 1, 1, -1, -1, -1, -1]) {
 
 [平台基础组件](https://reactnative.dev/docs/intro-react-native-components)　·　[Flutter 的界面组成](https://docs.flutter.dev/ui)
 
+## 换个情况，自己判断
+
+浏览器和手机应用都要实现三本上限，但一个使用 HTML 按钮，另一个使用原生控件。首先值得尝试共享什么？
+
+- **A**　把浏览器里的 document.querySelector 直接放到所有手机组件
+- **B**　强制两个平台有完全一样的物理像素和字体文件
+- **C**　输入旧数量和变更量、返回合法新数量的纯计算
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 C。** 上下限规则不依赖具体界面。对两端用同一组样例验证，再给各自控件连接动作。
+
+**如果你选了 A**　原生环境不一定提供浏览器的文档对象，访问控件的方式属于平台相关部分。
+
+**如果你选了 B**　尺寸与可访问性还要适应平台。复用业务计算不要求每一处显示完全相同。
+
+</details>
+
 ---
 
 **继续动手**　[React Native 用同一组件实现带上限的移动书单](../practice/07-native/README.md)　·　[独立完成一道变式](../practice/07-native/README.md#try-f0909)

@@ -102,6 +102,25 @@ disabled 控制能否按。accessibilityRole 描述这是一项按钮操作，ac
 
 [Pressable 的事件和回调](https://reactnative.dev/docs/pressable)　·　[样式组织](https://reactnative.dev/docs/style)　·　[Flex 布局](https://reactnative.dev/docs/flexbox)　·　[Expo 项目](https://docs.expo.dev/get-started/create-a-project/)
 
+## 换个情况，自己判断
+
+React Native 的 Pressable 写 onPress={add()}。刚显示画面就发生数量变化。要把加一留到用户按下时，应怎么写？
+
+- **A**　onPress={add() + 1}
+- **B**　onPress={add}
+- **C**　把容器 View 的名字改成 add
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 B。** 把函数本身交给控件，按下时再调用。若需固定传入数字，也可传一个在执行时调用 add(1) 的函数。
+
+**如果你选了 A**　外层加法依然要先调用 add，所以准备界面时就产生了动作。
+
+**如果你选了 C**　事件的执行时机由属性接到的值决定，给容器改名无法改变求值顺序。
+
+</details>
+
 ---
 
 **继续动手**　[React Native 用同一组件实现带上限的移动书单](../practice/07-native/README.md)　·　[独立完成一道变式](../practice/07-native/README.md#try-f0910)

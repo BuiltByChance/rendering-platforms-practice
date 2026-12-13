@@ -66,6 +66,25 @@ npm start
 
 [App Router 的布局与页面](https://nextjs.org/docs/app/getting-started/layouts-and-pages)　·　[增量更新与生产验证](https://nextjs.org/docs/app/guides/incremental-static-regeneration)
 
+## 换个情况，自己判断
+
+运费说明页在上午构建成静态 HTML，下午只改了上游文档。项目没有重新构建或运行时取数。晚上新读者拿到哪一版？
+
+- **A**　上午生成并留在网站目录里的静态版本
+- **B**　总是拿到上游最近保存的值
+- **C**　一定是空白页，静态页不能保存文字
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 A。** 上游内容的变化没有进入构建产物，下载同一个静态文件仍得到原值。
+
+**如果你选了 B**　题目没有配置每次读取上游的逻辑，服务器仅提供已有文件。
+
+**如果你选了 C**　静态生成本来就可以把当时的文字写入 HTML。
+
+</details>
+
 ---
 
 **继续动手**　[Next.js 用三只时钟分辨静态生成、请求渲染与增量再生成](../practice/01-next/README.md)　·　[独立完成一道变式](../practice/01-next/README.md#try-f0807)

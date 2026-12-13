@@ -81,6 +81,25 @@ python -m http.server 8373 --bind 127.0.0.1 --directory public
 
 [Python 路径对象](https://docs.python.org/3/library/pathlib.html)　·　[HTML 文字转义](https://docs.python.org/3/library/html.html#html.escape)　·　[文件服务器](https://docs.python.org/3/library/http.server.html)
 
+## 换个情况，自己判断
+
+静态站点生成器读取两篇 Markdown 和一份布局模板，生成三个网页。只把源 Markdown 拷给普通静态文件服务器，能保证得到相同站点吗？
+
+- **A**　能，因为浏览器原生理解所有模板变量
+- **B**　能，只要文件夹名字叫 public
+- **C**　不能，需要先执行生成步骤并部署生成物
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 C。** 布局、链接和目录页可能在构建时才出现。普通文件托管只会提供你部署上去的实际内容。
+
+**如果你选了 A**　浏览器可以显示网页，却不会自动运行任意生成器的模板语言。
+
+**如果你选了 B**　发布目录的名字只是约定，不会替你把输入转换成页面。
+
+</details>
+
 ---
 
 **继续动手**　[Gatsby 把页面组件和构建期查询变成静态文件](../practice/03-gatsby/README.md)　·　[独立完成一道变式](../practice/03-gatsby/README.md#try-f0901)

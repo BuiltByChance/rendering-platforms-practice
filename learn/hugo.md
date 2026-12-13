@@ -73,6 +73,25 @@ python -m http.server 8374 --bind 127.0.0.1 --directory preview
 
 [前置元数据](https://gohugo.io/content-management/front-matter/)　·　[模板中的当前对象](https://gohugo.io/templates/introduction/)
 
+## 换个情况，自己判断
+
+Hugo 中一篇文章前置设置了 draft: true。本机预览带 -D 可以看到，默认发布构建里却没有，先查哪一处？
+
+- **A**　把已生成的其他文章全部改成同一标题
+- **B**　比较预览和发布有没有包含草稿
+- **C**　把模板里的字号调大
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 B。** -D 会纳入草稿。确认文章可以公开后再改草稿标记，并检查实际生成目录。
+
+**如果你选了 A**　标题改变不解决这篇草稿被排除的问题，还会使辨认结果更困难。
+
+**如果你选了 C**　如果输出里根本没有这篇文章，字号不会让构建器选中它。
+
+</details>
+
 ---
 
 **继续动手**　[Hugo 用两套模板生成带目录的帮助站](../practice/04-hugo/README.md)　·　[独立完成一道变式](../practice/04-hugo/README.md#try-f0903)

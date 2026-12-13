@@ -107,6 +107,25 @@ const { data, error, status, refresh } = await useFetch('/api/price', {
 
 [页面目录](https://nuxt.com/docs/4.x/directory-structure/app/pages)　·　[服务端目录](https://nuxt.com/docs/4.x/directory-structure/server)　·　[数据获取与复用](https://nuxt.com/docs/4.x/getting-started/data-fetching)　·　[渲染方式](https://nuxt.com/docs/4.x/guide/concepts/rendering)
 
+## 换个情况，自己判断
+
+Nuxt 页面首次请求时已经用 useFetch 在服务端取得库存，浏览器接手时没有再发同样的请求。数据为什么还在？
+
+- **A**　框架可把已取得的数据随初始页面负载交给客户端复用
+- **B**　只要第一次不重复查询，以后就永远不能查
+- **C**　浏览器自动访问了服务器内存中的那个 JavaScript 对象
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 A。** 这避免了接管时不必要的重复请求。用户之后主动刷新数据仍可触发新的读取。
+
+**如果你选了 B**　首次复用和后续主动请求可以同时存在，刷新动作有独立触发时机。
+
+**如果你选了 C**　服务端和浏览器是不同运行空间，必须通过可传输的内容交换数据。
+
+</details>
+
 ---
 
 **继续动手**　[Nuxt 把服务端页面、纯客户端工作台和静态帮助放在一起](../practice/02-nuxt/README.md)　·　[独立完成一道变式](../practice/02-nuxt/README.md#try-f0803)

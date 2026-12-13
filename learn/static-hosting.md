@@ -93,6 +93,25 @@ curl.exe -I http://127.0.0.1:8376/absent/
 
 [相对地址如何解析](https://developer.mozilla.org/en-US/docs/Web/API/URL_API/Resolving_relative_references)　·　[本机文件服务](https://docs.python.org/3/library/http.server.html)
 
+## 换个情况，自己判断
+
+站点 /index.html 和 /help/index.html 都写 href="style.css"，实际只有 /style.css。为什么第二页缺样式？
+
+- **A**　第二页请求的是 /help/style.css
+- **B**　两个页面都固定从电脑桌面找 style.css
+- **C**　同一份 CSS 不能被两个页面引用
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 A。** 没有前导斜杠的普通相对路径会按当前文档目录解析。要按部署位置写正确的相对或基准路径。
+
+**如果你选了 B**　这里使用站点 URL，路径依据文档地址而非读者的工作目录。
+
+**如果你选了 C**　两页可以共享样式文件，只需请求到相同的正确资源。
+
+</details>
+
 ---
 
 **继续动手**　[同一份静态产物如何交给三种平台](../practice/06-host/README.md)　·　[独立完成一道变式](../practice/06-host/README.md#try-f0905)

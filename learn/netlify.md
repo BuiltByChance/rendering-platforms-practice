@@ -55,6 +55,25 @@
 
 [部署方式](https://docs.netlify.com/deploy/create-deploys/)　·　[按文件配置构建](https://docs.netlify.com/build/configure-builds/file-based-configuration/)　·　[响应头配置](https://docs.netlify.com/manage/routing/headers/)
 
+## 换个情况，自己判断
+
+Netlify 示例中 public 包含 index.html、样式和帮助页，上层另有构建脚本与笔记。要只发布访问者需要的文件，关键设置是什么？
+
+- **A**　把仓库最外层一律设为发布目录
+- **B**　只在 README 中声明哪些文件可看
+- **C**　核对构建结果并把发布目录指向 public
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 C。** 部署要从实际生成的可公开文件中取内容。先列清目录可以避免将项目内部文件一并提供给访客。
+
+**如果你选了 A**　这样可能多发布无关文件，还可能找不到期望的首页层级。
+
+**如果你选了 B**　说明文字不会替平台配置发布范围。
+
+</details>
+
 ---
 
 **继续动手**　[同一份静态产物如何交给三种平台](../practice/06-host/README.md)　·　[独立完成一道变式](../practice/06-host/README.md#try-f0906)

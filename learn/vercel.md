@@ -62,6 +62,25 @@ python -m http.server 8376 --bind 127.0.0.1 --directory preview
 
 [静态项目配置](https://vercel.com/docs/project-configuration/vercel-json)　·　[部署提升](https://vercel.com/docs/deployments/promoting-a-deployment)　·　[回滚生产部署](https://vercel.com/docs/deployments/rollback-production-deployment)
 
+## 换个情况，自己判断
+
+Vercel 的新预览地址显示 B，正式域名仍为 A。哪项证据能判断是否真的切到了生产版本？
+
+- **A**　只检查开发者电脑里的源文件是否写着 B
+- **B**　核对生产域名指向的部署与页面里的版本标记
+- **C**　只要预览中出现 B，所有域名就已经切换
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 B。** 预览和生产可以同时保留不同的部署。要验证的是读者实际使用的域名及它收到的内容。
+
+**如果你选了 A**　源文件可以和线上版本不同，不能据此推断正式流量落到哪个部署上。
+
+**如果你选了 C**　预览成功不表示已经完成生产发布或域名指向变化。
+
+</details>
+
 ---
 
 **继续动手**　[同一份静态产物如何交给三种平台](../practice/06-host/README.md)　·　[独立完成一道变式](../practice/06-host/README.md#try-f0907)

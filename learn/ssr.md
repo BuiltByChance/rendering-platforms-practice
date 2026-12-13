@@ -70,6 +70,25 @@ SSR 也允许后续有浏览器交互。页面先有文字，脚本加载之后�
 
 [connection 的含义](https://nextjs.org/docs/app/api-reference/functions/connection)　·　[服务端与客户端组件](https://nextjs.org/docs/app/getting-started/server-and-client-components)
 
+## 换个情况，自己判断
+
+商品页按每次请求在服务端生成且未缓存。在服务器查询书名之前人为让它多等半秒，再返回完整 HTML。最直接受影响的是哪一步？
+
+- **A**　昨天构建其他页面用的时间
+- **B**　浏览器必然要再请求一次同样的书名才会显示
+- **C**　等待该请求生成含书名的文档
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 C。** 这段取数发生在请求来到以后、返回所需正文以前，等待进入了本次服务端生成过程。
+
+**如果你选了 A**　过去的构建已经结束，按请求执行的查询不能改变过去的耗时。
+
+**如果你选了 B**　服务端已经把书名写进返回的 HTML，页面并不必然需要重复查询。
+
+</details>
+
 ---
 
 **继续动手**　[Next.js 用三只时钟分辨静态生成、请求渲染与增量再生成](../practice/01-next/README.md)　·　[独立完成一道变式](../practice/01-next/README.md#try-f0806)

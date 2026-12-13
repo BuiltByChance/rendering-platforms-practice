@@ -97,6 +97,25 @@ App Router 中此处的布局和页面默认是服务端组件。Books 计算上
 
 [文件路由和共享布局](https://nextjs.org/docs/app/getting-started/layouts-and-pages)　·　[客户端边界](https://nextjs.org/docs/app/api-reference/directives/use-client)
 
+## 换个情况，自己判断
+
+Next.js App Router 的页面既要在服务器读取商品资料，又要让用户通过按钮用 useState 选数量。怎样安排客户端边界？
+
+- **A**　在服务端组件里直接给浏览器按钮挂本地点击函数
+- **B**　把数据库访问凭据一起传给客户端组件再查书
+- **C**　让服务端负责读取数据，交互选择器单独做成客户端组件
+
+<details>
+<summary>选好了，再看每种说法的理由</summary>
+
+**选 C。** 客户端入口声明后可用状态和事件。把能序列化的必要数据传下去，其他服务端工作可保留。
+
+**如果你选了 A**　浏览器事件需要客户端执行环境。普通服务端组件不能直接把任意函数当事件传过去。
+
+**如果你选了 B**　页面所需的是商品数据，服务凭据应留在受控的服务端。
+
+</details>
+
 ---
 
 **继续动手**　[Next.js 用三只时钟分辨静态生成、请求渲染与增量再生成](../practice/01-next/README.md)　·　[独立完成一道变式](../practice/01-next/README.md#try-f0802)
