@@ -1,6 +1,6 @@
 # 05　Jekyll 从带日期的 Markdown 生成更新记录
 
-[← 上一章](../04-hugo/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-05)　·　[下一章 →](../06-host/README.md)
+[← 上一章](../04-hugo/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-05)　·　[下一章 →](../06-host/README.md)
 
 **验收目标**　用 Liquid 和布局复用一套导航，在文章、归档与站点目录间正确跳转。
 
@@ -19,6 +19,8 @@
 </details>
 
 <a id="learn-f0904"></a>
+
+**先读懂这一步**　[Jekyll](../../learn/jekyll.md)
 
 <details>
 <summary>先修回顾与原始资料 · Jekyll</summary>
@@ -125,4 +127,4 @@ title: 配送
 
 ---
 
-[← 上一章](../04-hugo/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-05)　·　[下一章 →](../06-host/README.md)
+[← 上一章](../04-hugo/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-05)　·　[下一章 →](../06-host/README.md)

@@ -1,5 +1,9 @@
 # 页面渲染、发布与跨端开发实战笔记
 
+同一张商品页，先看首次返回的 HTML 里有什么，再追问数据何时取、谁生成文件、页面何时能点击。
+
+**第一次学**　[从保存文件、运行命令开始](learn/basics/README.md)　·　[第 1 篇　元框架做了什么，为什么新建一个文件就能多一个网址](learn/meta-frameworks.md)　·　[全部 20 篇讲解](learn/README.md)
+
 做一个书店网站。商品目录适合提前生成，库存要按请求查询，促销可以短暂过期。帮助页需要能在项目子路径直接打开，移动端书单还要能在点击时更新。每一章都能单独运行。
 
 **准备**　前 3 章与第 7 章使用 Node.js 24 和 npm。Hugo、Jekyll、Flutter 按对应章节单独安装。只想练静态托管时可直接从第 6 章开始，本机预览使用 Python 3。不必同时注册三家平台。
@@ -7,6 +11,42 @@
 [下载源码与笔记 ZIP](https://github.com/BuiltByChance/rendering-platforms-practice/archive/refs/heads/main.zip)　·　[首次运行指南](https://github.com/BuiltByChance/web-protocols-review/blob/main/GETTING_STARTED.md)　·　[按词查找](practice/index.md)　·　[闭卷自测](practice/quiz.md)　·　[离线阅读](https://github.com/BuiltByChance/rendering-platforms-practice/raw/refs/heads/main/workshop.html)　·　[18 个专题总目录](https://github.com/BuiltByChance/web-protocols-review/blob/main/WORKSHOPS.md)
 
 **8 章 · 20 个条目 · 20 道分项练习与对应解法 · 1 道改错挑战 · 1 项综合验收**
+
+## 按技术从头看
+
+先看讲解中的例子，合上答案自己改一个条件，再到配套实作对照源码。
+
+**01　Next.js 用三只时钟分辨静态生成、请求渲染与增量再生成**
+
+[元框架](learn/meta-frameworks.md)　·　[Next.js](learn/nextjs.md)　·　[SSG](learn/ssg.md)　·　[SSR](learn/ssr.md)　·　[ISR](learn/isr.md)　·　[API 路由](learn/api-routes.md)　·　[混合渲染模式](learn/hybrid-rendering.md)
+
+**02　Nuxt 把服务端页面、纯客户端工作台和静态帮助放在一起**
+
+[CSR](learn/csr.md)　·　[Nuxt.js](learn/nuxt.md)
+
+**03　Gatsby 把页面组件和构建期查询变成静态文件**
+
+[静态站点生成器](learn/static-generator.md)　·　[Gatsby](learn/gatsby.md)
+
+**04　Hugo 用两套模板生成带目录的帮助站**
+
+[Hugo](learn/hugo.md)
+
+**05　Jekyll 从带日期的 Markdown 生成更新记录**
+
+[Jekyll](learn/jekyll.md)
+
+**06　同一份静态产物如何交给三种平台**
+
+[静态资源托管](learn/static-hosting.md)　·　[Netlify](learn/netlify.md)　·　[Vercel](learn/vercel.md)　·　[GitHub Pages](learn/github-pages.md)
+
+**07　React Native 用同一组件实现带上限的移动书单**
+
+[前端跨平台](learn/cross-platform.md)　·　[React Native](learn/react-native.md)
+
+**08　Flutter Web 创建书单、测试交互并交付浏览器产物**
+
+[Flutter Web](learn/flutter-web.md)
 
 ## 第一次动手
 

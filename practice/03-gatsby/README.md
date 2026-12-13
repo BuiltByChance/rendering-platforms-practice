@@ -1,6 +1,6 @@
 # 03　Gatsby 把页面组件和构建期查询变成静态文件
 
-[← 上一章](../02-nuxt/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-03)　·　[下一章 →](../04-hugo/README.md)
+[← 上一章](../02-nuxt/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-03)　·　[下一章 →](../04-hugo/README.md)
 
 **验收目标**　从站点配置取免运费门槛，生成独立页面，证明浏览器无需再访问 GraphQL 服务。
 
@@ -17,6 +17,8 @@
 </details>
 
 <a id="learn-f0901"></a><a id="learn-f0902"></a>
+
+**先读懂这一步**　[静态站点生成器](../../learn/static-generator.md)　·　[Gatsby](../../learn/gatsby.md)
 
 <details>
 <summary>先修回顾与原始资料 · 静态站点生成器 / Gatsby</summary>
@@ -142,4 +144,4 @@ export const Head=()=> <title>下单步骤</title>;
 
 ---
 
-[← 上一章](../02-nuxt/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-03)　·　[下一章 →](../04-hugo/README.md)
+[← 上一章](../02-nuxt/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-03)　·　[下一章 →](../04-hugo/README.md)

@@ -1,6 +1,6 @@
 # 02　Nuxt 把服务端页面、纯客户端工作台和静态帮助放在一起
 
-[← 上一章](../01-next/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-02)　·　[下一章 →](../03-gatsby/README.md)
+[← 上一章](../01-next/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-02)　·　[下一章 →](../03-gatsby/README.md)
 
 **验收目标**　用 routeRules 指定三个页面的渲染方式，区分查看响应与观察实时 DOM。
 
@@ -21,6 +21,8 @@
 </details>
 
 <a id="learn-f0803"></a><a id="learn-f0805"></a>
+
+**先读懂这一步**　[Nuxt.js](../../learn/nuxt.md)　·　[CSR](../../learn/csr.md)
 
 <details>
 <summary>先修回顾与原始资料 · Nuxt.js / CSR</summary>
@@ -166,4 +168,4 @@ const n=ref(0)
 
 ---
 
-[← 上一章](../01-next/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-02)　·　[下一章 →](../03-gatsby/README.md)
+[← 上一章](../01-next/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-02)　·　[下一章 →](../03-gatsby/README.md)

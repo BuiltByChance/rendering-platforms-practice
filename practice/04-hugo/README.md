@@ -1,6 +1,6 @@
 # 04　Hugo 用两套模板生成带目录的帮助站
 
-[← 上一章](../03-gatsby/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-04)　·　[下一章 →](../05-jekyll/README.md)
+[← 上一章](../03-gatsby/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-04)　·　[下一章 →](../05-jekyll/README.md)
 
 **验收目标**　不依赖主题，把两份内容转换成可在子目录发布的独立页面，并确保能往返。
 
@@ -18,6 +18,8 @@
 </details>
 
 <a id="learn-f0903"></a>
+
+**先读懂这一步**　[Hugo](../../learn/hugo.md)
 
 <details>
 <summary>先修回顾与原始资料 · Hugo</summary>
@@ -121,4 +123,4 @@ weight = 20
 
 ---
 
-[← 上一章](../03-gatsby/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-04)　·　[下一章 →](../05-jekyll/README.md)
+[← 上一章](../03-gatsby/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-04)　·　[下一章 →](../05-jekyll/README.md)

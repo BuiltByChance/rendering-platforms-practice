@@ -1,6 +1,6 @@
 # 06　同一份静态产物如何交给三种平台
 
-[← 上一章](../05-jekyll/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-06)　·　[下一章 →](../07-native/README.md)
+[← 上一章](../05-jekyll/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-06)　·　[下一章 →](../07-native/README.md)
 
 **验收目标**　能选对构建根目录与发布目录，预览、验收、切换版本并还原站点。
 
@@ -19,6 +19,8 @@
 </details>
 
 <a id="learn-f0905"></a>
+
+**先读懂这一步**　[静态资源托管](../../learn/static-hosting.md)
 
 <details>
 <summary>先修回顾与原始资料 · 静态资源托管</summary>
@@ -44,6 +46,8 @@ curl -I http://127.0.0.1:8376/absent/
 ## Netlify 按产物目录发布
 
 <a id="learn-f0906"></a>
+
+**先读懂这一步**　[Netlify](../../learn/netlify.md)
 
 <details>
 <summary>先修回顾与原始资料 · Netlify</summary>
@@ -75,6 +79,8 @@ curl -I http://127.0.0.1:8376/absent/
 ## Vercel 区分预览和生产
 
 <a id="learn-f0907"></a>
+
+**先读懂这一步**　[Vercel](../../learn/vercel.md)
 
 <details>
 <summary>先修回顾与原始资料 · Vercel</summary>
@@ -113,6 +119,8 @@ curl -I http://127.0.0.1:8376/absent/
 ## GitHub Pages 从明确的制品部署
 
 <a id="learn-f0908"></a>
+
+**先读懂这一步**　[GitHub Pages](../../learn/github-pages.md)
 
 <details>
 <summary>先修回顾与原始资料 · GitHub Pages</summary>
@@ -234,4 +242,4 @@ jobs:
 
 ---
 
-[← 上一章](../05-jekyll/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-06)　·　[下一章 →](../07-native/README.md)
+[← 上一章](../05-jekyll/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-06)　·　[下一章 →](../07-native/README.md)

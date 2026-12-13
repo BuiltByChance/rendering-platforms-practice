@@ -1,6 +1,6 @@
 # 08　Flutter Web 创建书单、测试交互并交付浏览器产物
 
-[← 上一章](../07-native/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-08)
+[← 上一章](../07-native/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-08)
 
 **验收目标**　用 Dart 状态管理复现 0 至 3 本的计数器，独立完成脚手架、测试、构建与本地预览。
 
@@ -15,6 +15,8 @@
 </details>
 
 <a id="learn-f0911"></a>
+
+**先读懂这一步**　[Flutter Web](../../learn/flutter-web.md)
 
 <details>
 <summary>先修回顾与原始资料 · Flutter Web</summary>
@@ -175,4 +177,4 @@ flutter:
 
 ---
 
-[← 上一章](../07-native/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-08)
+[← 上一章](../07-native/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-08)

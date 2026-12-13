@@ -1,6 +1,6 @@
 # 01　Next.js 用三只时钟分辨静态生成、请求渲染与增量再生成
 
-[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-01)　·　[下一章 →](../02-nuxt/README.md)
+[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-01)　·　[下一章 →](../02-nuxt/README.md)
 
 **验收目标**　给目录、库存与促销选择不同生成时机，拿响应正文和二次请求证明选择生效。
 
@@ -20,6 +20,8 @@
 </details>
 
 <a id="learn-f0801"></a><a id="learn-f0802"></a><a id="learn-f0804"></a>
+
+**先读懂这一步**　[元框架](../../learn/meta-frameworks.md)　·　[Next.js](../../learn/nextjs.md)　·　[混合渲染模式](../../learn/hybrid-rendering.md)
 
 <details>
 <summary>先修回顾与原始资料 · 元框架 / Next.js / 混合渲染模式</summary>
@@ -51,6 +53,8 @@ npm start
 ## 目录在构建时生成，浏览器接管按钮
 
 <a id="learn-f0807"></a>
+
+**先读懂这一步**　[SSG](../../learn/ssg.md)
 
 <details>
 <summary>先修回顾与原始资料 · SSG</summary>
@@ -102,6 +106,8 @@ export default function Buy(){
 
 <a id="learn-f0806"></a>
 
+**先读懂这一步**　[SSR](../../learn/ssr.md)
+
 <details>
 <summary>先修回顾与原始资料 · SSR</summary>
 
@@ -127,6 +133,8 @@ export default async function Live(){
 
 <a id="learn-f0808"></a>
 
+**先读懂这一步**　[ISR](../../learn/isr.md)
+
 <details>
 <summary>先修回顾与原始资料 · ISR</summary>
 
@@ -150,6 +158,8 @@ export default function Deals(){
 ## API 路由独立返回数据
 
 <a id="learn-f0809"></a>
+
+**先读懂这一步**　[API 路由](../../learn/api-routes.md)
 
 <details>
 <summary>先修回顾与原始资料 · API 路由</summary>
@@ -302,4 +312,4 @@ Windows PowerShell 可用 `curl.exe`。A 返回 200 与 left 6，B 返回 404 �
 
 ---
 
-[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-01)　·　[下一章 →](../02-nuxt/README.md)
+[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-01)　·　[下一章 →](../02-nuxt/README.md)

@@ -1,6 +1,6 @@
 # 07　React Native 用同一组件实现带上限的移动书单
 
-[← 上一章](../06-host/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-07)　·　[下一章 →](../08-flutter/README.md)
+[← 上一章](../06-host/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-07)　·　[下一章 →](../08-flutter/README.md)
 
 **验收目标**　写出不直接依赖 DOM 的界面，说明组件、事件与平台宿主的分工。
 
@@ -18,6 +18,8 @@
 </details>
 
 <a id="learn-f0909"></a><a id="learn-f0910"></a>
+
+**先读懂这一步**　[前端跨平台](../../learn/cross-platform.md)　·　[React Native](../../learn/react-native.md)
 
 <details>
 <summary>先修回顾与原始资料 · 前端跨平台 / React Native</summary>
@@ -148,4 +150,4 @@ npx expo start
 
 ---
 
-[← 上一章](../06-host/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-07)　·　[下一章 →](../08-flutter/README.md)
+[← 上一章](../06-host/README.md)　·　[从零学](../../learn/README.md)　·　[专题首页](../../README.md)　·　[按词找练习](../index.md)　·　[本章自测](../quiz.md#quiz-07)　·　[下一章 →](../08-flutter/README.md)
