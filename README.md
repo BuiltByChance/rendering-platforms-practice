@@ -4,9 +4,9 @@
 
 **准备**　前 3 章与第 7 章使用 Node.js 24 和 npm。Hugo、Jekyll、Flutter 按对应章节单独安装。只想练静态托管时可直接从第 6 章开始，本机预览使用 Python 3。不必同时注册三家平台。
 
-[下载源码与笔记 ZIP](https://github.com/BuiltByChance/rendering-platforms-practice/archive/refs/heads/main.zip)　·　[按词查找](practice/index.md)　·　[闭卷自测](practice/quiz.md)　·　[离线阅读](https://github.com/BuiltByChance/rendering-platforms-practice/raw/refs/heads/main/workshop.html)　·　[18 个专题总目录](https://github.com/BuiltByChance/web-protocols-review/blob/main/WORKSHOPS.md)
+[下载源码与笔记 ZIP](https://github.com/BuiltByChance/rendering-platforms-practice/archive/refs/heads/main.zip)　·　[首次运行指南](https://github.com/BuiltByChance/web-protocols-review/blob/main/GETTING_STARTED.md)　·　[按词查找](practice/index.md)　·　[闭卷自测](practice/quiz.md)　·　[离线阅读](https://github.com/BuiltByChance/rendering-platforms-practice/raw/refs/heads/main/workshop.html)　·　[18 个专题总目录](https://github.com/BuiltByChance/web-protocols-review/blob/main/WORKSHOPS.md)
 
-**8 章 · 20 个条目 · 20 道分项练习与对应解法 · 1 项综合验收**
+**8 章 · 20 个条目 · 20 道分项练习与对应解法 · 1 道改错挑战 · 1 项综合验收**
 
 ## 第一次动手
 
@@ -15,6 +15,12 @@
 `python -m http.server 8376 --bind 127.0.0.1 --directory public`
 
 **通过条件**　从 http://127.0.0.1:8376/ 进入详情页，刷新后仍有样式。
+
+## 改错挑战
+
+**[部署到子目录以后，为什么只有详情页丢了样式](practice/challenge/README.md)**　模拟浏览器解析相对资源地址，找出入口正常而深层页面失败的原因。
+
+在 `practice/challenge` 中先运行检查，观察失败再改代码。初始版本故意保留问题。Python 3.13。已验证初始实现触发失败，参考实现通过同一套 5 项检查。
 
 ## 为商品页、帮助站和移动端选择生成与发布方式
 
