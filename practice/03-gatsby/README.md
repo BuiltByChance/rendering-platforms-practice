@@ -6,6 +6,16 @@
 
 **实测**　Gatsby 5、React 18。构建两条文件路由，核对初始 HTML、静态链接与浏览器往返
 
+<details>
+<summary>本章文件 · 4 份</summary>
+
+- [gatsby-config.js](gatsby-config.js)
+- [package.json](package.json)
+- [src/pages/index.js](src/pages/index.js)
+- [src/pages/order.js](src/pages/order.js)
+
+</details>
+
 <a id="learn-f0901"></a><a id="learn-f0902"></a>
 
 <details>
@@ -13,11 +23,11 @@
 
 **静态站点生成器（Static Site Generator）**　静态站点生成器在构建时读取内容和模板，产出可由文件服务器分发的 HTML 与其他资源。SSG 描述生成策略，生成器负责实现它。
 
-[jekyllrb.com](https://jekyllrb.com/docs/)
+[jekyllrb.com](https://jekyllrb.com/docs/)　·　[独立练习](#try-f0901)
 
 **Gatsby**　Gatsby 基于 React，默认可在构建期预渲染页面，再由浏览器接管交互。它也提供延迟静态生成与服务端渲染等选项。
 
-[gatsbyjs.com](https://www.gatsbyjs.com/docs/conceptual/rendering-options/)
+[gatsbyjs.com](https://www.gatsbyjs.com/docs/conceptual/rendering-options/)　·　[独立练习](#try-f0902)
 
 </details>
 
@@ -95,6 +105,40 @@ export const Head=()=> <title>下单步骤</title>;
 </details>
 
 [文件路由](https://www.gatsbyjs.com/docs/reference/routing/creating-routes/) · [GraphQL 数据层](https://www.gatsbyjs.com/docs/reference/graphql-data-layer/graphql-api/)
+
+## 分项练习
+
+先合上示例，完成下列改写或推演，再展开核对。每次保留一份能证明结果的记录，例如测试输出、前后对照或时序图。
+
+<a id="try-f0901"></a>
+
+### 静态站点生成器（Static Site Generator）
+
+关闭生成器进程，只用普通静态服务器提供网站，直接访问二级路径和刷新。
+
+<details>
+<summary>核对做法与结果</summary>
+
+输出目录应已有 HTML 和相对资源。若首页正常但深链失败，检查目录索引文件和链接前缀。修改输入后需再次构建和发布，不能依赖开发服务器动态补页。
+
+[回看讲解](#learn-f0901)
+
+</details>
+
+<a id="try-f0902"></a>
+
+### Gatsby
+
+修改 Gatsby 的免运费门槛，指出构建期间查询发生的位置，并查找静态 HTML 中的新数字。
+
+<details>
+<summary>核对做法与结果</summary>
+
+项目在构建时从站点配置经 GraphQL 取得数据。先在开发查询页验证字段，再重新 build，直接从 public 访问两条路径。浏览器无需运行一个额外的 GraphQL 服务。
+
+[回看讲解](#learn-f0902)
+
+</details>
 
 ---
 

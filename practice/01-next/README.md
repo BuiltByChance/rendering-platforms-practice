@@ -6,6 +6,19 @@
 
 **实测**　Next.js 16 App Router。生产构建与本地 Node 服务，比较三条路由的时间戳、交互按钮与 API 200 / 404
 
+<details>
+<summary>本章文件 · 7 份</summary>
+
+- [app/api/stock/route.js](app/api/stock/route.js)
+- [app/buy.jsx](app/buy.jsx)
+- [app/deals/page.jsx](app/deals/page.jsx)
+- [app/layout.jsx](app/layout.jsx)
+- [app/live/page.jsx](app/live/page.jsx)
+- [app/page.jsx](app/page.jsx)
+- [package.json](package.json)
+
+</details>
+
 <a id="learn-f0801"></a><a id="learn-f0802"></a><a id="learn-f0804"></a>
 
 <details>
@@ -13,15 +26,15 @@
 
 **元框架（Meta-Framework）**　元框架建立在界面库或框架之上，为路由、数据获取、页面渲染、构建与部署提供组合方案。开发者可以围绕页面组织业务。
 
-[react.dev](https://react.dev/learn/creating-a-react-app)
+[react.dev](https://react.dev/learn/creating-a-react-app)　·　[独立练习](#try-f0801)
 
 **Next.js（React）**　Next.js 的 App Router 默认用服务端组件组织页面和布局。需要状态、事件和浏览器能力的部分，可通过 `'use client'` 划定客户端模块边界。
 
-[nextjs.org](https://nextjs.org/docs/app/getting-started/server-and-client-components)
+[nextjs.org](https://nextjs.org/docs/app/getting-started/server-and-client-components)　·　[独立练习](#try-f0802)
 
 **混合渲染模式（Hybrid Rendering）**　混合渲染允许同一应用为不同路由或区域选择生成时机和缓存方式。关键条件是数据新鲜度、共享范围与交互需求。
 
-[nuxt.com](https://nuxt.com/docs/4.x/guide/concepts/rendering)
+[nuxt.com](https://nuxt.com/docs/4.x/guide/concepts/rendering)　·　[独立练习](#try-f0804)
 
 </details>
 
@@ -44,7 +57,7 @@ npm start
 
 **SSG（Static Site Generation，静态站点生成）**　静态站点生成把页面生成工作提前到构建阶段。构建得到的 HTML 能被重复分发，适合内容相对稳定且可公开共享的页面。
 
-[nextjs.org](https://nextjs.org/docs/pages/building-your-application/rendering/static-site-generation)
+[nextjs.org](https://nextjs.org/docs/pages/building-your-application/rendering/static-site-generation)　·　[独立练习](#try-f0807)
 
 </details>
 
@@ -94,7 +107,7 @@ export default function Buy(){
 
 **SSR（Server-Side Rendering，服务端渲染）**　服务端渲染按请求生成页面 HTML，可以结合本次请求的上下文取数。浏览器收到内容后，仍可下载脚本接管后续交互。
 
-[nextjs.org](https://nextjs.org/docs/pages/building-your-application/rendering/server-side-rendering)
+[nextjs.org](https://nextjs.org/docs/pages/building-your-application/rendering/server-side-rendering)　·　[独立练习](#try-f0806)
 
 </details>
 
@@ -119,7 +132,7 @@ export default async function Live(){
 
 **ISR（Incremental Static Regeneration，增量静态再生成）**　增量静态再生成允许已缓存的页面在上线后按规则重新生成，减少每次内容变化都重建整个站点的开销。
 
-[nextjs.org](https://nextjs.org/docs/app/guides/incremental-static-regeneration)
+[nextjs.org](https://nextjs.org/docs/app/guides/incremental-static-regeneration)　·　[独立练习](#try-f0808)
 
 </details>
 
@@ -143,7 +156,7 @@ export default function Deals(){
 
 **API 路由（API Routes）**　API 路由把特定路径和 HTTP 方法映射到服务端处理函数，可在同一工程内提供数据响应。处理函数负责校验请求、授权和返回结果。
 
-[nextjs.org · 1](https://nextjs.org/docs/pages/building-your-application/routing/api-routes)　·　[nextjs.org · 2](https://nextjs.org/docs/app/getting-started/route-handlers)
+[nextjs.org · 1](https://nextjs.org/docs/pages/building-your-application/routing/api-routes)　·　[nextjs.org · 2](https://nextjs.org/docs/app/getting-started/route-handlers)　·　[独立练习](#try-f0809)
 
 </details>
 
@@ -177,6 +190,115 @@ Windows PowerShell 可用 `curl.exe`。A 返回 200 与 left 6，B 返回 404 �
 </details>
 
 [服务端与客户端组件](https://nextjs.org/docs/app/getting-started/server-and-client-components) · [connection](https://nextjs.org/docs/app/api-reference/functions/connection) · [ISR 与生产验证](https://nextjs.org/docs/app/guides/incremental-static-regeneration) · [Route Handlers](https://nextjs.org/docs/app/getting-started/route-handlers)
+
+## 分项练习
+
+先合上示例，完成下列改写或推演，再展开核对。每次保留一份能证明结果的记录，例如测试输出、前后对照或时序图。
+
+<a id="try-f0801"></a>
+
+### 元框架（Meta-Framework）
+
+把同一商品拆成列表、库存页、交互按钮和数据接口。哪些职责交给元框架，哪些仍需要自己约定？
+
+<details>
+<summary>核对做法与结果</summary>
+
+框架提供文件路由、构建、服务端执行与客户端接管机制。业务自己决定公开范围、数据新鲜度、权限和失败行为。给四个部分分别写出运行地点与更新条件。
+
+[回看讲解](#learn-f0801)
+
+</details>
+
+<a id="try-f0802"></a>
+
+### Next.js（React）
+
+用 App Router 新增 /quote，读取查询中的 sku，展示结果并保留一个可点击的子组件。
+
+<details>
+<summary>核对做法与结果</summary>
+
+新增 app/quote/page.jsx，按本章版本 await searchParams。把交互放进带 use client 指令的叶子组件。比较直接访问的原始 HTML 与加载脚本后的点击行为。
+
+[回看讲解](#learn-f0802)
+
+</details>
+
+<a id="try-f0804"></a>
+
+### 混合渲染模式（Hybrid Rendering）
+
+商品说明一天变一次，促销约五秒可更新，个性化库存查询不能给其他用户复用。请分配渲染策略。
+
+<details>
+<summary>核对做法与结果</summary>
+
+目录可按构建生成，促销用可再验证页面，库存使用请求时计算或鉴权数据接口，并限制缓存。画出缓存所在层。页面构建方式不会替你完成身份检查。
+
+[回看讲解](#learn-f0804)
+
+</details>
+
+<a id="try-f0807"></a>
+
+### SSG（Static Site Generation，静态站点生成）
+
+记录目录页中的生成时间。重启服务一次、重新 build 一次，哪一步应更新它？
+
+<details>
+<summary>核对做法与结果</summary>
+
+使用同一构建结果启动服务，静态时间在多次请求和重启后应一致。重新构建会生成新内容。页面包含可点击的客户端组件仍可在构建时生成初始 HTML。
+
+[回看讲解](#learn-f0807)
+
+</details>
+
+<a id="try-f0806"></a>
+
+### SSR（Server-Side Rendering，服务端渲染）
+
+对生产服务的 /live 间隔一秒请求两次，页面显示的库存相同时怎样证明生成时机？
+
+<details>
+<summary>核对做法与结果</summary>
+
+比较原始响应中的 time 值，核对 await connection() 之后读取的服务器时间。固定的库存数字本身不能证明是否重新渲染，还要排除上游缓存返回旧页面。
+
+[回看讲解](#learn-f0806)
+
+</details>
+
+<a id="try-f0808"></a>
+
+### ISR（Incremental Static Regeneration，增量静态再生成）
+
+访问 /deals 后等待超过 revalidate=5 的窗口，再连续读取几次。为什么第一条仍可能是旧时间？
+
+<details>
+<summary>核对做法与结果</summary>
+
+记录首次、过期后首次和稍后请求的 time。过期使内容可重新生成，后续请求可以触发后台更新。不能把五秒理解为严格定时刷新或新数据必达的上限。
+
+[回看讲解](#learn-f0808)
+
+</details>
+
+<a id="try-f0809"></a>
+
+### API 路由（API Routes）
+
+为 /api/stock 写三条契约检查，覆盖 sku=A、未知编号和缺省参数。
+
+<details>
+<summary>核对做法与结果</summary>
+
+检查 HTTP 状态、JSON 字段和缓存策略。A 返回 200、left 为 6 且 no-store，未知与缺省在本例都返回 404。确认访问的是 route.js 处理的接口而非页面组件。
+
+[回看讲解](#learn-f0809)
+
+</details>
 
 ---
 

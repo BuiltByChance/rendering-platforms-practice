@@ -4,7 +4,17 @@
 
 **准备**　前 3 章与第 7 章使用 Node.js 24 和 npm。Hugo、Jekyll、Flutter 按对应章节单独安装。只想练静态托管时可直接从第 6 章开始，本机预览使用 Python 3。不必同时注册三家平台。
 
-[下载源码与笔记 ZIP](https://github.com/BuiltByChance/rendering-platforms-practice/archive/refs/heads/main.zip)　·　[按词查找](practice/index.md)　·　[闭卷自测](practice/quiz.md)　·　[系列目录](https://github.com/BuiltByChance/web-protocols-review)
+[下载源码与笔记 ZIP](https://github.com/BuiltByChance/rendering-platforms-practice/archive/refs/heads/main.zip)　·　[按词查找](practice/index.md)　·　[闭卷自测](practice/quiz.md)　·　[离线阅读](https://github.com/BuiltByChance/rendering-platforms-practice/raw/refs/heads/main/workshop.html)　·　[18 个专题总目录](https://github.com/BuiltByChance/web-protocols-review/blob/main/WORKSHOPS.md)
+
+**8 章 · 20 个条目 · 20 道分项练习与对应解法 · 1 项综合验收**
+
+## 第一次动手
+
+从仓库下载 ZIP 并解压。准备 Python 3 与浏览器，进入 [practice/06-host](practice/06-host/README.md)。
+
+`python -m http.server 8376 --bind 127.0.0.1 --directory public`
+
+**通过条件**　从 http://127.0.0.1:8376/ 进入详情页，刷新后仍有样式。
 
 ## 为商品页、帮助站和移动端选择生成与发布方式
 
@@ -35,3 +45,11 @@
 ## 怎样核对
 
 每章开头注明实际验证的环境和边界。章内可展开概念回顾和原始资料。示例使用练习数据，真实系统还需根据版本、权限、容量与部署环境核对。
+
+**离线复习**　解压后打开 `workshop.html`，可按关键词找讲解、复制代码、做题并在本机记录进度。首次装依赖和查阅外部资料可能需要网络。
+
+## 接着练
+
+[16　容器、编排与云平台](https://github.com/BuiltByChance/cloud-native-devops-review)　·　[17　服务监控、日志与前端观测](https://github.com/BuiltByChance/observability-practice)
+
+[跨专题总目录](https://github.com/BuiltByChance/web-protocols-review/blob/main/WORKSHOPS.md)　·　[双窗口综合项目](https://github.com/BuiltByChance/web-protocols-review/blob/main/practice/project/README.md)

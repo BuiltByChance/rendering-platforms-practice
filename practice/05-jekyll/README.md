@@ -6,6 +6,18 @@
 
 **实测**　Ubuntu 24.04 与 Jekyll 4.3.2。验证文章路由、日期顺序、站点子路径和正文过滤器
 
+<details>
+<summary>本章文件 · 6 份</summary>
+
+- [_config.yml](_config.yml)
+- [_layouts/base.html](_layouts/base.html)
+- [_posts/2025-01-02-order.md](_posts/2025-01-02-order.md)
+- [_posts/2025-01-03-shipping.md](_posts/2025-01-03-shipping.md)
+- [Gemfile](Gemfile)
+- [index.html](index.html)
+
+</details>
+
 <a id="learn-f0904"></a>
 
 <details>
@@ -13,7 +25,7 @@
 
 **Jekyll**　Jekyll 用布局、模板与内容文件生成静态网页。文件开头由分隔线包围的 YAML 块称为 Front Matter，用于声明页面元数据。
 
-[jekyllrb.com](https://jekyllrb.com/docs/front-matter/)
+[jekyllrb.com](https://jekyllrb.com/docs/front-matter/)　·　[独立练习](#try-f0904)
 
 </details>
 
@@ -91,6 +103,25 @@ title: 配送
 </details>
 
 [布局](https://jekyllrb.com/docs/step-by-step/04-layouts/) · [文章](https://jekyllrb.com/docs/step-by-step/08-blogging/) · [构建配置](https://jekyllrb.com/docs/configuration/options/)
+
+## 分项练习
+
+先合上示例，完成下列改写或推演，再展开核对。每次保留一份能证明结果的记录，例如测试输出、前后对照或时序图。
+
+<a id="try-f0904"></a>
+
+### Jekyll
+
+给 Jekyll 增加一篇已发布文章，首页只显示最新两篇，检查子路径下的链接。
+
+<details>
+<summary>核对做法与结果</summary>
+
+文件名遵守日期与标题规则，保留 front matter。Liquid 遍历 site.posts 并 limit:2，链接用 relative_url 处理 baseurl。查 _site 中的输出，排除未来日期导致的缺页。
+
+[回看讲解](#learn-f0904)
+
+</details>
 
 ---
 

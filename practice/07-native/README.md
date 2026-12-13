@@ -6,6 +6,17 @@
 
 **部分实测**　React Native Web 0.21 与 React 19，Chrome 测试计数、上限及重置。真机步骤另列，未在设备安装
 
+<details>
+<summary>本章文件 · 5 份</summary>
+
+- [App.jsx](App.jsx)
+- [index.html](index.html)
+- [main.jsx](main.jsx)
+- [package.json](package.json)
+- [vite.config.js](vite.config.js)
+
+</details>
+
 <a id="learn-f0909"></a><a id="learn-f0910"></a>
 
 <details>
@@ -13,15 +24,15 @@
 
 **前端跨平台（Cross-Platform Development）**　跨平台开发让多种终端共享部分代码和设计，同时在设备能力、输入方式、导航习惯与可访问性上保留必要差异。
 
-[reactnative.dev](https://reactnative.dev/docs/platform-specific-code)
+[reactnative.dev](https://reactnative.dev/docs/platform-specific-code)　·　[独立练习](#try-f0909)
 
 **React Native**　React Native 用 React 描述界面，通过平台原生组件展示视图、文字和交互。平台间可共享组件逻辑及部分界面代码。
 
-[reactnative.dev](https://reactnative.dev/docs/intro-react-native-components)
+[reactnative.dev](https://reactnative.dev/docs/intro-react-native-components)　·　[独立练习](#try-f0910)
 
 </details>
 
-在本章运行 `npm install` 和 `npm run dev`，手机尺寸查看 `http://127.0.0.1:8377/`。连续点「添加一本」三次，显示 3/3，按钮应禁用；重置回到 0/3。再用键盘走一次，检查焦点和禁用状态。
+在本章运行 `npm install` 和 `npm run dev`，手机尺寸查看 `http://127.0.0.1:8377/`。连续点「添加一本」三次，显示 3/3，按钮应禁用。重置回到 0/3。再用键盘走一次，检查焦点和禁用状态。
 
 **[App.jsx](App.jsx)**
 
@@ -100,6 +111,40 @@ npx expo start
 </details>
 
 [React Native 组件](https://reactnative.dev/docs/components-and-apis) · [Pressable](https://reactnative.dev/docs/pressable) · [React Native Web](https://github.com/necolas/react-native-web)
+
+## 分项练习
+
+先合上示例，完成下列改写或推演，再展开核对。每次保留一份能证明结果的记录，例如测试输出、前后对照或时序图。
+
+<a id="try-f0909"></a>
+
+### 前端跨平台（Cross-Platform Development）
+
+把数量约束抽到平台无关函数里，让网页和原生入口共同使用。
+
+<details>
+<summary>核对做法与结果</summary>
+
+函数只接收当前值与增量，返回 0 至 3。用边界和连续点击序列验收。页面元素、触摸事件、存储和可访问性适配留在宿主层，分别检查不同设备。
+
+[回看讲解](#learn-f0909)
+
+</details>
+
+<a id="try-f0910"></a>
+
+### React Native
+
+在 React Native 计数器中实现重置，并说清 Web 适配层能证明到哪一步。
+
+<details>
+<summary>核对做法与结果</summary>
+
+用 View、Text 和 Pressable 等宿主抽象，绑定 onPress，记录当前值和禁用状态。在网页复核状态流后，还要在目标原生环境核对触摸、布局与无障碍语义。
+
+[回看讲解](#learn-f0910)
+
+</details>
 
 ---
 

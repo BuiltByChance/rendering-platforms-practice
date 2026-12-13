@@ -19,6 +19,8 @@
 
 部分能力依赖服务端运行环境。若发布目标只支持静态文件，选型时就要检查哪些功能可以导出。
 
+[用具体任务验证](01-next/README.md#try-f0801)
+
 </details>
 
 **2**　为什么声明了客户端组件，首次渲染时直接读取 window 仍可能失败？
@@ -31,6 +33,8 @@
 服务端读取商品介绍，把可序列化的商品编号传给收藏按钮。只有按钮等交互部分需要在客户端处理点击。
 
 客户端组件也能参与首次 HTML 预渲染。依赖 `window` 的初始化要考虑实际执行时机。
+
+[用具体任务验证](01-next/README.md#try-f0802)
 
 </details>
 
@@ -45,6 +49,8 @@
 
 对访客可共享的页面和依赖登录身份的页面要分别设计缓存。还应确认部署环境支持所选策略。
 
+[用具体任务验证](01-next/README.md#try-f0804)
+
 </details>
 
 **4**　作者已修正文稿，为什么读者刷新静态帮助页仍看到原文？
@@ -57,6 +63,8 @@
 帮助中心在构建时生成每篇说明。读者打开页面时可直接获取静态文件，搜索和反馈按钮仍能通过脚本工作。
 
 内容源修改后，已发布的静态 HTML 不会自行同步。需要重新构建部署，或另行引入更新机制。
+
+[用具体任务验证](01-next/README.md#try-f0807)
 
 </details>
 
@@ -71,6 +79,8 @@
 
 服务端查询较慢会拖长响应等待。传给页面的属性可能出现在浏览器里，敏感信息应留在服务端。
 
+[用具体任务验证](01-next/README.md#try-f0806)
+
 </details>
 
 **6**　第 61 秒才有首位访问者，为什么他仍可能读到旧内容？
@@ -84,6 +94,8 @@
 
 时间间隔没有保证页面准时刷新。没有请求或生成失败时，旧版本可能保留更久。
 
+[用具体任务验证](01-next/README.md#try-f0808)
+
 </details>
 
 **7**　项目导出成静态文件后，为何动态提交接口还需要独立的运行环境？
@@ -96,6 +108,8 @@
 Next.js 的 Pages Router 可用 `pages/api/items.ts`，App Router 可用 `app/api/items/route.ts` 导出 `GET`，二者是不同路由体系中的示例。
 
 客户端可直接请求公开地址。动态处理依赖能执行服务端代码的环境，纯静态托管不能按请求替它执行。
+
+[用具体任务验证](01-next/README.md#try-f0809)
 
 </details>
 
@@ -114,6 +128,8 @@ Next.js 的 Pages Router 可用 `pages/api/items.ts`，App Router 可用 `app/ap
 
 若两端首次输出依赖不同的随机值或时间，可能出现水合不一致。可把首屏需要的数据传给客户端复用。
 
+[用具体任务验证](02-nuxt/README.md#try-f0803)
+
 </details>
 
 **9**　为什么浏览器已收到成功的页面响应，用户却还在等待正文？
@@ -126,6 +142,8 @@ Next.js 的 Pages Router 可用 `pages/api/items.ts`，App Router 可用 `app/ap
 后台报表先显示骨架，数据返回后才绘制图表。切换筛选条件可以只更新对应区域，不必重新加载整个文档。
 
 首屏内容可能依赖多次下载与脚本执行。可检查初始 HTML 中是否已有正文，并提供加载、失败和空结果状态。
+
+[用具体任务验证](02-nuxt/README.md#try-f0805)
 
 </details>
 
@@ -144,6 +162,8 @@ Next.js 的 Pages Router 可用 `pages/api/items.ts`，App Router 可用 `app/ap
 
 生成器能够预先写好页面。需要实时查询的内容，还要通过浏览器请求或额外的服务端能力实现。
 
+[用具体任务验证](03-gatsby/README.md#try-f0901)
+
 </details>
 
 **11**　为什么把所有文章都改成延迟生成后，不能只检查构建耗时？
@@ -156,6 +176,8 @@ Next.js 的 Pages Router 可用 `pages/api/items.ts`，App Router 可用 `app/ap
 把热门文章预先构建好，冷门归档用延迟静态生成，等到有人首次访问某篇文章时再生成对应页面。
 
 推迟生成可以缩短首次构建，但会让部分工作移到访问阶段，部署平台也需具备相应能力。
+
+[用具体任务验证](03-gatsby/README.md#try-f0902)
 
 </details>
 
@@ -174,6 +196,8 @@ Next.js 的 Pages Router 可用 `pages/api/items.ts`，App Router 可用 `app/ap
 
 本地预览参数可能包含额外内容。部署前先看输出目录，检查草稿状态、发布时间和目标路径。
 
+[用具体任务验证](04-hugo/README.md#try-f0903)
+
 </details>
 
 <a id="quiz-05"></a>
@@ -190,6 +214,8 @@ Next.js 的 Pages Router 可用 `pages/api/items.ts`，App Router 可用 `app/ap
 文章头部指定 `layout: post` 与 `title: 入门`，布局就能从页面变量中取得标题，将正文放入共享外观中。
 
 元数据块要放在文件开头，并遵守 YAML 的格式约定。模板未生效时，先确认文件被正确识别和处理。
+
+[用具体任务验证](05-jekyll/README.md#try-f0904)
 
 </details>
 
@@ -208,6 +234,8 @@ Next.js 的 Pages Router 可用 `pages/api/items.ts`，App Router 可用 `app/ap
 
 静态文件可以请求其他服务，但不能自行执行服务端代码。还要确认发布目录与网页引用的路径一致。
 
+[用具体任务验证](06-host/README.md#try-f0905)
+
 </details>
 
 **15**　为什么单页应用内部跳转正常，刷新同一地址却可能返回 404？
@@ -220,6 +248,8 @@ Next.js 的 Pages Router 可用 `pages/api/items.ts`，App Router 可用 `app/ap
 使用浏览器历史路由的单页应用，可在 `_redirects` 末尾写 `/* /index.html 200`，让直接访问的内页交给前端路由解析。
 
 过宽的回退规则可能把资源错误也变成 HTML 响应。应优先处理接口和特殊路径，并核对响应内容类型。
+
+[用具体任务验证](06-host/README.md#try-f0906)
 
 </details>
 
@@ -234,6 +264,8 @@ Next.js 的 Pages Router 可用 `pages/api/items.ts`，App Router 可用 `app/ap
 
 预览与生产的环境变量、域名和回调地址可能不同。预览通过后仍需验证与正式环境相关的配置。
 
+[用具体任务验证](06-host/README.md#try-f0907)
+
 </details>
 
 **17**　本地根路径访问正常，项目站点却丢失样式，怎样从请求地址判断原因？
@@ -246,6 +278,8 @@ Next.js 的 Pages Router 可用 `pages/api/items.ts`，App Router 可用 `app/ap
 项目发布在 `https://owner.github.io/guide/` 时，`/style.css` 会指向域名根目录，`/guide/style.css` 才指向项目目录。
 
 部署到子路径时要正确设置站点基准路径。若使用自定义域名，路径规则可能随之改变。
+
+[用具体任务验证](06-host/README.md#try-f0908)
 
 </details>
 
@@ -264,6 +298,8 @@ Next.js 的 Pages Router 可用 `pages/api/items.ts`，App Router 可用 `app/ap
 
 追求所有界面代码完全一致，可能增加平台判断并损害体验。应按行为和维护成本划分共享边界。
 
+[用具体任务验证](07-native/README.md#try-f0909)
+
 </details>
 
 **19**　为什么能复用 React 状态逻辑，却不能把所有 div 标签原样搬到手机应用？
@@ -276,6 +312,8 @@ Next.js 的 Pages Router 可用 `pages/api/items.ts`，App Router 可用 `app/ap
 用 `View` 承载布局，用 `Text` 显示商品名。业务逻辑可沿用已有函数，展示层则按原生组件能力组织。
 
 现成网页组件若直接依赖 DOM 或浏览器样式系统，通常需要重写或通过适配层处理。
+
+[用具体任务验证](07-native/README.md#try-f0910)
 
 </details>
 
@@ -293,5 +331,7 @@ Next.js 的 Pages Router 可用 `pages/api/items.ts`，App Router 可用 `app/ap
 已有移动端绘图工具可以试做网页版，重点检查键鼠操作、窗口缩放、键盘焦点和浏览器中的加载体验。
 
 长篇文章、需要文档流的内容站应评估原生网页方案。还要核对移动端依赖的插件是否有 Web 实现。
+
+[用具体任务验证](08-flutter/README.md#try-f0911)
 
 </details>

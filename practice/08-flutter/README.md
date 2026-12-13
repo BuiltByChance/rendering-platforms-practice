@@ -6,6 +6,14 @@
 
 **实测**　Flutter 3.50.3，组件测试、Web 生产构建、Chrome 点击及静态入口检查。浏览器测试用本地构建中的 CanvasKit 和可联网的默认字体。未发布到托管平台
 
+<details>
+<summary>本章文件 · 2 份</summary>
+
+- [lib/main.dart](lib/main.dart)
+- [test/widget_test.dart](test/widget_test.dart)
+
+</details>
+
 <a id="learn-f0911"></a>
 
 <details>
@@ -13,7 +21,7 @@
 
 **Flutter Web**　Flutter Web 把使用 Dart 与 Flutter 编写的界面部署到浏览器，适合重用已有应用的组件和交互逻辑。
 
-[docs.flutter.dev](https://docs.flutter.dev/platform-integration/web/faq)
+[docs.flutter.dev](https://docs.flutter.dev/platform-integration/web/faq)　·　[独立练习](#try-f0911)
 
 </details>
 
@@ -145,6 +153,25 @@ flutter:
 </details>
 
 [交互与状态](https://docs.flutter.dev/ui/interactivity) · [组件测试](https://docs.flutter.dev/cookbook/testing/widget/introduction) · [Web 构建](https://docs.flutter.dev/platform-integration/web/building)
+
+## 分项练习
+
+先合上示例，完成下列改写或推演，再展开核对。每次保留一份能证明结果的记录，例如测试输出、前后对照或时序图。
+
+<a id="try-f0911"></a>
+
+### Flutter Web
+
+给 Flutter Web 计数器增加清零按键，并补一个点击后立刻检查文字的 widget 测试。
+
+<details>
+<summary>核对做法与结果</summary>
+
+事件回调通过 setState 改数量。测试中 tap 后 pump 再查找零值和禁用状态。运行 flutter test 与 flutter build web，在目标 base-href 下核对资源和字体。
+
+[回看讲解](#learn-f0911)
+
+</details>
 
 ---
 

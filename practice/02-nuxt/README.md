@@ -6,6 +6,20 @@
 
 **实测**　Nuxt 4 与 Nitro 生产包。对照首个 HTTP 文档、预生成文件、浏览器水合和再次取数
 
+<details>
+<summary>本章文件 · 8 份</summary>
+
+- [app/app.vue](app/app.vue)
+- [app/pages/desk.vue](app/pages/desk.vue)
+- [app/pages/help.vue](app/pages/help.vue)
+- [app/pages/index.vue](app/pages/index.vue)
+- [nuxt.config.ts](nuxt.config.ts)
+- [package.json](package.json)
+- [server/api/stock.get.ts](server/api/stock.get.ts)
+- [start.mjs](start.mjs)
+
+</details>
+
 <a id="learn-f0803"></a><a id="learn-f0805"></a>
 
 <details>
@@ -13,11 +27,11 @@
 
 **Nuxt.js（Nuxt，Vue）**　Nuxt 基于 Vue，提供文件路由、数据获取和通用渲染。服务端先生成 HTML，浏览器再执行相应代码以接管交互，这一步称为水合。
 
-[nuxt.com](https://nuxt.com/docs/4.x/getting-started/introduction)
+[nuxt.com](https://nuxt.com/docs/4.x/getting-started/introduction)　·　[独立练习](#try-f0803)
 
 **CSR（Client-Side Rendering，客户端渲染）**　客户端渲染把主要界面的生成交给浏览器。浏览器先取得网页入口和必要脚本，再获取数据并更新 DOM。
 
-[nextjs.org](https://nextjs.org/docs/pages/building-your-application/rendering/client-side-rendering)
+[nextjs.org](https://nextjs.org/docs/pages/building-your-application/rendering/client-side-rendering)　·　[独立练习](#try-f0805)
 
 </details>
 
@@ -99,9 +113,9 @@ const n=ref(0)
 <template><main><h1>配送说明</h1><p>演示区满两本免运费。</p></main></template>
 ```
 
-`ssr:false` 的工作台先收到外壳，等脚本运行才出现内容。适合依赖浏览器能力的界面，网络慢时需要可理解的等待和失败反馈。它不是权限措施，接口必须独立验证访问者。`prerender:true` 在构建时生成帮助页。修改配送文案却不重新构建，原生产产物仍然保留旧文案。
+`ssr:false` 的工作台先收到外壳，等脚本运行才出现内容。适合依赖浏览器能力的界面，网络慢时需要可理解的等待和失败反馈。页面渲染策略无法提供访问控制，接口必须独立验证访问者。`prerender:true` 在构建时生成帮助页。修改配送文案却不重新构建，原生产产物仍然保留旧文案。
 
-首页调用服务器 API。只复制 .output/public 到静态空间会丢失运行时处理器。发布混合站要使用对应的服务器或平台预设；若只交付静态站，把所需数据改到构建期或可访问的独立服务。
+首页调用服务器 API。只复制 .output/public 到静态空间会丢失运行时处理器。发布混合站要使用对应的服务器或平台预设。若只交付静态站，把所需数据改到构建期或可访问的独立服务。
 
 ## 不看提示重做
 
@@ -115,6 +129,40 @@ const n=ref(0)
 </details>
 
 [渲染与路由规则](https://nuxt.com/docs/4.x/guide/concepts/rendering) · [取数与水合](https://nuxt.com/docs/4.x/getting-started/data-fetching) · [server 目录](https://nuxt.com/docs/4.x/directory-structure/server)
+
+## 分项练习
+
+先合上示例，完成下列改写或推演，再展开核对。每次保留一份能证明结果的记录，例如测试输出、前后对照或时序图。
+
+<a id="try-f0803"></a>
+
+### Nuxt.js（Nuxt，Vue）
+
+给 Nuxt 增加一个预生成的 /about 和只能在浏览器渲染的 /preview，用同一套方法验证。
+
+<details>
+<summary>核对做法与结果</summary>
+
+添加两个 app/pages 文件，并在 routeRules 分别设 prerender 与 ssr:false。构建后查 .output/public 和响应正文，最后用浏览器确认客户端挂载成功。开发模式的结果不能代替生产验证。
+
+[回看讲解](#learn-f0803)
+
+</details>
+
+<a id="try-f0805"></a>
+
+### CSR（Client-Side Rendering，客户端渲染）
+
+关闭 JavaScript 分别打开 Nuxt 的 /desk 与预渲染帮助页，再恢复执行。
+
+<details>
+<summary>核对做法与结果</summary>
+
+查看原始响应里的实际正文，记录应用外壳与有意义内容的差别。纯客户端页的业务内容依赖脚本执行，重新允许脚本后再检查 DOM。网络面板有 200 不代表内容已能阅读。
+
+[回看讲解](#learn-f0805)
+
+</details>
 
 ---
 

@@ -6,6 +6,18 @@
 
 **部分实测**　本机检查两级目录、资源响应、404 与配置格式。云端账号、站点、计费及回滚步骤留给各自的练习项目
 
+<details>
+<summary>本章文件 · 6 份</summary>
+
+- [netlify.toml](netlify.toml)
+- [pages.example.yml](pages.example.yml)
+- [public/index.html](public/index.html)
+- [public/order/index.html](public/order/index.html)
+- [public/site.css](public/site.css)
+- [vercel.json](vercel.json)
+
+</details>
+
 <a id="learn-f0905"></a>
 
 <details>
@@ -13,7 +25,7 @@
 
 **静态资源托管（Static Hosting）**　静态托管按路径分发已经生成的 HTML、脚本、样式和图片。托管平台也可能提供构建服务，但生成产物与对外提供文件是两个环节。
 
-[GitHub Docs](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages)
+[GitHub Docs](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages)　·　[独立练习](#try-f0905)
 
 </details>
 
@@ -25,7 +37,7 @@ curl -I http://127.0.0.1:8376/site.css
 curl -I http://127.0.0.1:8376/absent/
 ```
 
-预期 HTML、CSS 均为 200 且媒体类型匹配，未知路径为 404。静态资源托管按路径提供文件。二级页使用 ../site.css，适用于域名根和项目子路径。只有前端路由站点才考虑按需回退到入口文件；把不存在的脚本也重写成 HTML 会造成难定位的 MIME 错误。
+预期 HTML、CSS 均为 200 且媒体类型匹配，未知路径为 404。静态资源托管按路径提供文件。二级页使用 ../site.css，适用于域名根和项目子路径。只有前端路由站点才考虑按需回退到入口文件。把不存在的脚本也重写成 HTML 会造成难定位的 MIME 错误。
 
 以下任选一种。只在自己有权发布的独立演示项目操作，先核对公开范围、访问控制、额度与费用。下文把本章文件夹当成独立项目根，public 是唯一可发布目录。直接导入整套笔记会选错目录。
 
@@ -38,7 +50,7 @@ curl -I http://127.0.0.1:8376/absent/
 
 **Netlify**　Netlify 可以发布构建目录，并通过重写规则让特定请求获得不同路径的内容，同时保留用户在地址栏看到的原路径。
 
-[docs.netlify.com](https://docs.netlify.com/manage/routing/redirects/rewrites-proxies/)
+[docs.netlify.com](https://docs.netlify.com/manage/routing/redirects/rewrites-proxies/)　·　[独立练习](#try-f0906)
 
 </details>
 
@@ -69,7 +81,7 @@ curl -I http://127.0.0.1:8376/absent/
 
 **Vercel**　Vercel 将开发、预览和生产环境区分开来，可为代码变更建立单独的预览部署，供团队在进入正式环境前验证页面。
 
-[vercel.com](https://vercel.com/docs/deployments/environments)
+[vercel.com](https://vercel.com/docs/deployments/environments)　·　[独立练习](#try-f0907)
 
 </details>
 
@@ -107,7 +119,7 @@ curl -I http://127.0.0.1:8376/absent/
 
 **GitHub Pages**　GitHub Pages 从仓库中的内容或工作流生成的静态产物发布站点。默认项目站点的地址通常带有仓库名这一层路径。
 
-[GitHub Docs](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site)
+[GitHub Docs](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site)　·　[独立练习](#try-f0908)
 
 </details>
 
@@ -153,6 +165,70 @@ jobs:
 <summary>对照</summary>
 
 先检查本次制品根部的 site.css 和 order/index.html，再检查浏览器请求的完整 URL 与响应 Content-Type。若资源路径正确但样式旧，对比源码哈希、缓存头和禁用缓存后的响应。先恢复一致产物，再考虑给静态资源加内容指纹。不要因为首页 200 就判定整站可用。
+
+</details>
+
+## 分项练习
+
+先合上示例，完成下列改写或推演，再展开核对。每次保留一份能证明结果的记录，例如测试输出、前后对照或时序图。
+
+<a id="try-f0905"></a>
+
+### 静态资源托管（Static Hosting）
+
+本地只提供 public，模拟在 /manual/ 下托管。写一份上线后最小抽检清单。
+
+<details>
+<summary>核对做法与结果</summary>
+
+直接访问首页、深链、CSS 和不存在的路径。核对内容、MIME、相对路径与缓存头。保留已验证的上一份产物，记录当前和回退后的版本标识。
+
+[回看讲解](#learn-f0905)
+
+</details>
+
+<a id="try-f0906"></a>
+
+### Netlify
+
+给 Netlify 指定这个子项目所在的位置，使发布目录包含 order/index.html。
+
+<details>
+<summary>核对做法与结果</summary>
+
+站点基目录取 practice/06-host，发布 public。先查生成目录，再在预览域验证 /order/ 和 /site.css 的响应头。若出现双重 public 路径，检查路径是相对哪个目录解析的。
+
+[回看讲解](#learn-f0906)
+
+</details>
+
+<a id="try-f0907"></a>
+
+### Vercel
+
+在 Vercel 区分项目根目录、Output Directory 与生产域名。预览成功后还需检查什么？
+
+<details>
+<summary>核对做法与结果</summary>
+
+根目录应能读到 vercel.json，产物目录为 public。预览和生产分别核对相同路径的正文、样式、缓存和版本，保留可回退的旧部署。本地静态服务只能证明文件布局。
+
+[回看讲解](#learn-f0907)
+
+</details>
+
+<a id="try-f0908"></a>
+
+### GitHub Pages
+
+假设项目站点发布在 /books/ 下，找出把 CSS 写成 /site.css 时的错误。
+
+<details>
+<summary>核对做法与结果</summary>
+
+浏览器会从域名根取资源。按子路径生成或使用正确层级的相对链接，Pages 制品根应直接有 index.html。检查示例工作流的上传路径与 Pages 来源配置。
+
+[回看讲解](#learn-f0908)
 
 </details>
 

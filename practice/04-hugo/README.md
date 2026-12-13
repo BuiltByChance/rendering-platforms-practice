@@ -6,6 +6,17 @@
 
 **实测**　Hugo 0.172 基础版。生成 HTML，检查条目顺序、Markdown 转换和 /manual/ 前缀
 
+<details>
+<summary>本章文件 · 5 份</summary>
+
+- [content/order.md](content/order.md)
+- [content/shipping.md](content/shipping.md)
+- [hugo.toml](hugo.toml)
+- [layouts/home.html](layouts/home.html)
+- [layouts/page.html](layouts/page.html)
+
+</details>
+
 <a id="learn-f0903"></a>
 
 <details>
@@ -13,7 +24,7 @@
 
 **Hugo**　Hugo 以内容文件、布局模板和站点配置为输入，适合组织文档、博客与分类页，提供本地预览和正式构建命令。
 
-[gohugo.io](https://gohugo.io/getting-started/quick-start/)
+[gohugo.io](https://gohugo.io/getting-started/quick-start/)　·　[独立练习](#try-f0903)
 
 </details>
 
@@ -88,6 +99,25 @@ weight = 20
 </details>
 
 [模板语法](https://gohugo.io/templates/introduction/) · [模板种类](https://gohugo.io/templates/types/) · [相对 URL](https://gohugo.io/functions/urls/relurl/)
+
+## 分项练习
+
+先合上示例，完成下列改写或推演，再展开核对。每次保留一份能证明结果的记录，例如测试输出、前后对照或时序图。
+
+<a id="try-f0903"></a>
+
+### Hugo
+
+将 Hugo 文档站从根路径迁至 /guide/，给它增加退货页面。
+
+<details>
+<summary>核对做法与结果</summary>
+
+新建内容文件，确认未设为草稿，用相应 baseURL 构建。列表由布局枚举，链接由站点和页面 URL 辅助生成。检查标题、详情路径、返回首页都含且只含一次 /guide/。
+
+[回看讲解](#learn-f0903)
+
+</details>
 
 ---
 
