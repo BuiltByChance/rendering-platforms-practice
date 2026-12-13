@@ -1,8 +1,16 @@
 # 页面渲染、发布与跨端开发 · 从头学
 
-[专题首页](../README.md)　·　[从保存文件开始](basics/README.md)　·　[按词找练习](../practice/index.md)　·　[闭卷自测](../practice/quiz.md)
+[专题首页](../README.md)　·　[从保存文件开始](basics/README.md)　·　[查语法](basics/symbols.md)　·　[逐步看](walk.md)　·　[按词找练习](../practice/index.md)　·　[闭卷自测](../practice/quiz.md)
 
 同一张商品页，先看首次返回的 HTML 里有什么，再追问数据何时取、谁生成文件、页面何时能点击。
+
+## 先完成一件小事　判断书名在哪里生成
+
+[从本机地址到 HTTP 请求与 JSON 响应](basics/network.md) → [标签、样式、DOM 和点击事件](basics/page.md) → [CSR](csr.md) → [SSG](ssg.md) → [SSR](ssr.md)
+
+先看第一次返回的 HTML，再看执行脚本后的页面。指出生成书名的时间和地点。
+
+## 逐篇学习
 
 第一次读代码，先按 [基础课目录](basics/README.md) 选择要补的写法。每篇开头给出本篇会用到的基础。遇到长程序先跟一组明确输入，看执行到哪一行时结果发生变化。
 
@@ -31,4 +39,4 @@
 
 ---
 
-[专题首页](../README.md)　·　[从保存文件开始](basics/README.md)　·　[按词找练习](../practice/index.md)　·　[闭卷自测](../practice/quiz.md)
+[专题首页](../README.md)　·　[从保存文件开始](basics/README.md)　·　[查语法](basics/symbols.md)　·　[逐步看](walk.md)　·　[按词找练习](../practice/index.md)　·　[闭卷自测](../practice/quiz.md)

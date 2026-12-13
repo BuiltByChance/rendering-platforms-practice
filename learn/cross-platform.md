@@ -2,7 +2,7 @@
 
 [专题首页](../README.md)　·　[从头学](README.md)　·　[配套实作](../practice/07-native/README.md)　·　[独立练习](../practice/07-native/README.md#try-f0909)
 
-**第一次读代码**　[基础课](basics/README.md)　·　[函数、参数、返回值、箭头与回调](basics/functions.md)　·　[对象、数组、循环、解构、map 与展开](basics/js-data.md)
+**第一次读代码**　[基础课](basics/README.md)　·　[术语和符号](basics/symbols.md)　·　[函数、参数、返回值、箭头与回调](basics/functions.md)　·　[对象、数组、循环、解构、map 与展开](basics/js-data.md)
 
 **需要时回看**　[前端框架与库](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/learn/ui-frameworks.md)　·　[状态管理](https://github.com/BuiltByChance/ui-frameworks-practice/blob/main/learn/state-management.md)
 

@@ -2,7 +2,7 @@
 
 [专题首页](../README.md)　·　[从头学](README.md)　·　[配套实作](../practice/08-flutter/README.md)　·　[独立练习](../practice/08-flutter/README.md#try-f0911)
 
-**第一次读代码**　[基础课](basics/README.md)　·　[打开终端、进入目录、读命令、停止服务](basics/terminal.md)　·　[函数、参数、返回值、箭头与回调](basics/functions.md)　·　[赋值、字符串、真假、条件与逐行跟踪](basics/thinking.md)
+**第一次读代码**　[基础课](basics/README.md)　·　[术语和符号](basics/symbols.md)　·　[打开终端、进入目录、读命令、停止服务](basics/terminal.md)　·　[函数、参数、返回值、箭头与回调](basics/functions.md)　·　[赋值、字符串、真假、条件与逐行跟踪](basics/thinking.md)
 
 **需要时回看**　[前端跨平台](cross-platform.md)
 

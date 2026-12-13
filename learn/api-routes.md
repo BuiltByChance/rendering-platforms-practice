@@ -2,7 +2,7 @@
 
 [专题首页](../README.md)　·　[从头学](README.md)　·　[配套实作](../practice/01-next/README.md)　·　[独立练习](../practice/01-next/README.md#try-f0809)
 
-**第一次读代码**　[基础课](basics/README.md)　·　[从本机地址到 HTTP 请求与 JSON 响应](basics/network.md)　·　[Node.js、npm、模块和 import](basics/modules.md)　·　[Promise、then、await 和错误处理](basics/async.md)　·　[对象、数组、循环、解构、map 与展开](basics/js-data.md)
+**第一次读代码**　[基础课](basics/README.md)　·　[术语和符号](basics/symbols.md)　·　[从本机地址到 HTTP 请求与 JSON 响应](basics/network.md)　·　[Node.js、npm、模块和 import](basics/modules.md)　·　[Promise、then、await 和错误处理](basics/async.md)　·　[对象、数组、循环、解构、map 与展开](basics/js-data.md)
 
 **需要时回看**　[元框架](meta-frameworks.md)　·　[HTTP](https://github.com/BuiltByChance/web-protocols-review/blob/main/learn/http.md)　·　[JSON](https://github.com/BuiltByChance/browser-dom-practice/blob/main/learn/json.md)
 

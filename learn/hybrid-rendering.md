@@ -2,7 +2,7 @@
 
 [专题首页](../README.md)　·　[从头学](README.md)　·　[配套实作](../practice/01-next/README.md)　·　[独立练习](../practice/01-next/README.md#try-f0804)
 
-**第一次读代码**　[基础课](basics/README.md)　·　[从本机地址到 HTTP 请求与 JSON 响应](basics/network.md)　·　[Node.js、npm、模块和 import](basics/modules.md)　·　[配置文件、缩进、环境变量与占位符](basics/config.md)
+**第一次读代码**　[基础课](basics/README.md)　·　[术语和符号](basics/symbols.md)　·　[从本机地址到 HTTP 请求与 JSON 响应](basics/network.md)　·　[Node.js、npm、模块和 import](basics/modules.md)　·　[配置文件、缩进、环境变量与占位符](basics/config.md)
 
 **需要时回看**　[CSR](csr.md)　·　[SSG](ssg.md)　·　[SSR](ssr.md)　·　[ISR](isr.md)　·　[Nuxt.js](nuxt.md)
 
